@@ -1,0 +1,22 @@
+.audioCard {
+  position: sticky;
+  bottom: 16px;
+}
+
+.audioTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.audioTitle {
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.audioElement {
+  width: 100%;
+}
+
